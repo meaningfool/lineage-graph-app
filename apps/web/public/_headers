@@ -16,3 +16,5 @@
   Cache-Control: public, max-age=14400, must-revalidate
 /nano-banana.png
   Cache-Control: public, max-age=14400, must-revalidate
+/share.png
+  Cache-Control: public, max-age=14400, must-revalidate
